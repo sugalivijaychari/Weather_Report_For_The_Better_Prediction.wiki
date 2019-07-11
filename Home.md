@@ -77,10 +77,10 @@ As we discussed earlier in the abstract, the data have more importance in the pr
 
 Reliable data in the sense, the data is collected from trusted sources which guarantee that they collected this whole data by themselves and by proper manner. The problems of having the data from the untrusted source are:
 
-	   The data may not be collected by genuine methods.
-	   The data may be collected manually.
-	   The data may be tampered by not maintaining proper systems.
-	   The timestamp and location at the time collection of the data may not be maintained well.
+* The data may not be collected by genuine methods.
+* The data may be collected manually.
+* The data may be tampered by not maintaining proper systems.
+* The timestamp and location at the time collection of the data may not be maintained well.
 
 From these above-mentioned problems, the accuracy of predicting something may be affected. This is a brief background of our problem.
 
@@ -110,9 +110,9 @@ In the existing system, the data is either collected manually or by genuinely me
 
 The historical data used for prediction is stored in centralized databases. Centralized databases are vulnerable because of the following reasons:
 
-    	Data monitorization is done by admins. Admins can tamper the data for their own personal benefits, or they can access the data and sell to others.
-    	Data can be destroyed due to natural hazards. There is no way to retrieve back.
-    	Data is stored in servers either manually or by an automated process. If data is stored manually, there will be human error.
+* Data monitorization is done by admins. Admins can tamper the data for their own personal benefits, or they can access the data and sell to others.
+* Data can be destroyed due to natural hazards. There is no way to retrieve back.
+* Data is stored in servers either manually or by an automated process. If data is stored manually, there will be human error.
 
 ## 3.3: Loopholes in the existing system:-
 
@@ -122,8 +122,8 @@ As we discussed earlier, the data stored in centralized servers are vulnerable a
 
 The solution to providing trusted and reliable data is of two categories. They are:
 
-    	Provide an automated channel to measure, collect and store the data.
-    	Use a decentralized database like Blockchain to protect the data.
+* Provide an automated channel to measure, collect and store the data.
+* Use a decentralized database like Blockchain to protect the data.
 
 ### 3.4.1: Provide an automated channel to measure, collect and store the data:-
 
@@ -137,10 +137,10 @@ By using the decentralized databases like Blockchain, no one can tamper the data
 
 The method we proposed is building an automated channel and storing in a decentralized database. The automated channel comprises of four stages. They are:
 
-    	Measuring values using the Internet of Things.
-    	Sending the measured values into a decentralized cloud.
-    	Taking the data from decentralized cloud to the smart contract using Oraclize technique.
-    	Storing the collected data in Blockchain.
+* Measuring values using the Internet of Things.
+* Sending the measured values into a decentralized cloud.
+* Taking the data from decentralized cloud to the smart contract using Oraclize technique.
+* Storing the collected data in Blockchain.
 
 ### 3.5.1: Measuring values using the Internet of Things:-
 
@@ -175,15 +175,15 @@ Oraclize is developed by Oracle company to make the interaction between smart co
 
 One solution is to accept data inputs from more than one untrusted or partially trusted party and then execute the data-dependent action only after a number of them have provided the same answer or an answer within some constraints. This type of system can be considered a decentralized oracle system. Unfortunately, this approach has severe limitations:
 
-	   It requires a predefined standard on the data format.
-	   It is inherently inefficient; all the parties participating will require a fee and, for every request, it will take time before reaching a sufficient number of answers.
+* It requires a predefined standard on the data format.
+* It is inherently inefficient; all the parties participating will require a fee and, for every request, it will take time before reaching a sufficient number of answers.
 
 The solution developed by Oraclize is instead to demonstrate that the data fetched from the original data-source is genuine and untampered. This is accomplished by accompanying the returned data together with a document called authenticity proof. The authenticity proofs can build upon different technologies such as auditable virtual machines and Trusted Execution Environments. This solution elegantly solves the Oracle Problem:
 
-	   Blockchain Application's developers and the users of such applications don't have to trust Oraclize; the security model is maintained.
-	   Data providers don't have to modify their services in order to be compatible with blockchain protocols. Smart contracts can directly access data from Web sites or APIs.
+* Blockchain Application's developers and the users of such applications don't have to trust Oraclize; the security model is maintained.
+* Data providers don't have to modify their services in order to be compatible with blockchain protocols. Smart contracts can directly access data from Web sites or APIs.
 
-Oraclize engine can be easily integrated with both private and public instances of different blockchain protocols. While building the service, the Oraclize team has realized that the concept of authenticity proofs has much broader applicability than initially envisioned. For example, the Oraclize Random Data-source can be used even by traditional gambling applications to ensure users of continuous fairness of operation. Oraclize can operate with data sources from URL(HTML, JSON, API etc.,), Wolfram Alpha and IPFS(Interplanetary file system).
+Oraclize engine can be easily integrated with both private and public instances of different blockchain protocols. While building the service, the Oraclize team has realized that the concept of authenticity proofs has much broader applicability than initially envisioned. For example, the Oraclize Random Data-source can be used even by traditional gambling applications to ensure users of continuous fairness of operation. Oraclize can operate with data sources from URL(HTML, JSON, API, etc.,), Wolfram Alpha and IPFS(Interplanetary file system).
 
 We have used URL data source and JSON format to take the data from cloud to the smart contract of a Blockchain. To achieve the above challenge, we have written a smart contract using solidity programming language. You can access the code, it placed in this repository with the name - "STWDBBP.sol" and you can access the code using the link: https://github.com/sugalivijaychari/Weather-Report-For-The-Better-Prediction/blob/master/STWDBBP.sol
 
@@ -217,24 +217,24 @@ By the successful integration of things with Blockchain, we can even extend this
 
 # REFERENCES
 
-	[1]	Satoshi Nakamoto, Bitcoin: A peer-to-peer electronic cash system, a white paper in 2008.
-	[2]	Edureka, https://www.edureka.co/blockchain-training?gclid=EAIaIQobChMIupS5ztSN3wIVVg4rCh1UAgk8EAAYASAAEgJ18_D_BwE, online certification course taken in 2017.
-	[3]	Arduino code, https://github.com/VeeruSubbuAmi/DHT22/blob/master/DHT22.ino 
-	[4]	Prediction Algorithms, https://www.quora.com/What-are-weather-prediction-algorithms-Are-there-any-predefined-algorithms
-	[5]	Oraclize, https://docs.oraclize.it/#background
-	[6]	Solidity Open Source, https://solidity.readthedocs.io/en/v0.4.25/.
-	[7]	Ethereum Community, https://readthedocs.org/projects/ethereum-homestead/.
-	[8]	Dapps, Ethereum community, http://ethdocs.org/en/latest/contracts-and-transactions/developer-tools.html.
-	[9]	Truffle framework, https://truffleframework.com/.
-	[10]	Gavin Wood, Ethereum yellow paper, https://ethereum.github.io/yellowpaper/paper.pdf sited in 2018.
-	[11]	Ethereum Community, Remix browser, https://remix.readthedocs.io/en/latest/.
-	[12]	Etherscan, https://etherscan.io/.
-	[13]	Metamask, https://metamask.io/.
-	[14]	Web3.js, Open docs, https://web3js.readthedocs.io/en/1.0/.
-	[15]	Coursera Buffalo University, Specialization on Blockchain, https://www.coursera.org/specializations/blockchain, taken in 2018.
-	[16]	New Zealand Transport Agency, https://vehicleinspection.nzta.govt.nz/virms/entry-certification/pre-reg-and-vin/vehicle-attributes/recording-vehicle-attributes, sited in 2013.
-	[17]	Post capes, https://www.postscapes.com/blockchains-and-the-internet-of-things/. 
-	[18]	Xalentis, https://gideonvos.wordpress.com/2017/12/20/gps-iot-blockchain-integration-to-erp/. 
+* Satoshi Nakamoto, Bitcoin: A peer-to-peer electronic cash system, a white paper in 2008.
+* Edureka, https://www.edureka.co/blockchain-training?gclid=EAIaIQobChMIupS5ztSN3wIVVg4rCh1UAgk8EAAYASAAEgJ18_D_BwE, online certification course is taken in 2017.
+* Arduino code, https://github.com/VeeruSubbuAmi/DHT22/blob/master/DHT22.ino 
+* Prediction Algorithms, https://www.quora.com/What-are-weather-prediction-algorithms-Are-there-any-predefined-algorithms
+* Oraclize, https://docs.oraclize.it/#background
+* Solidity Open Source, https://solidity.readthedocs.io/en/v0.4.25/.
+* Ethereum Community, https://readthedocs.org/projects/ethereum-homestead/.
+* Dapps, Ethereum community, http://ethdocs.org/en/latest/contracts-and-transactions/developer-tools.html.
+* Truffle framework, https://truffleframework.com/.
+* Gavin Wood, Ethereum yellow paper, https://ethereum.github.io/yellowpaper/paper.pdf sited in 2018.
+* Ethereum Community, Remix browser, https://remix.readthedocs.io/en/latest/.
+* Etherscan, https://etherscan.io/.
+* Metamask, https://metamask.io/.
+* Web3.js, Open docs, https://web3js.readthedocs.io/en/1.0/.
+* Coursera Buffalo University, Specialization on Blockchain, https://www.coursera.org/specializations/blockchain, taken in 2018.
+* New Zealand Transport Agency, https://vehicleinspection.nzta.govt.nz/virms/entry-certification/pre-reg-and-vin/vehicle-attributes/recording-vehicle-attributes, sited in 2013.
+* Post capes, https://www.postscapes.com/blockchains-and-the-internet-of-things/. 
+* Xalentis, https://gideonvos.wordpress.com/2017/12/20/gps-iot-blockchain-integration-to-erp/. 
 
 
 
