@@ -2,6 +2,9 @@
 Storing the trusted weather reports on Blockchain for the better prediction is the project which integrates most advanced technologies such as Blockchain, Internet of Things and Artificial Intelligence. All the details of this project are explained below.
 
 
+***
+
+
 # ABSTRACT
 
    Nowadays, data is a very important aspect of the modern world. During the past, the prediction algorithms are not much accurate because of the lack of more data. Now, the predictions algorithms perform better because of having more data. The techie formula is that updating ourselves with ongoing technology for efficient and effective results. Hence, in the field of predicting something using any kind of algorithm, we should take care of the accuracy. Accuracy depends on the type of data, quantity, and quality of data. If the data is collected by the untrusted source, then it affects the accuracy in prediction. So, we have taken one example of predicting something to improve the accuracy by collecting the trusted data and by storing in reliable data storages.
@@ -13,6 +16,9 @@ Storing the trusted weather reports on Blockchain for the better prediction is t
    We have taken weather prediction as an example. To predict the weather, the main attributes are temperature, humidity, air pressure, precipitation and wind speed. We are measuring these attributed by using IoT devices and sensors. After measuring, the immediate action is to store these measurements in Blockchain. As we know that there is no direct possibility to store the external data into Blockchain, we found an alternate method to store the external data (the measurements) into Blockchain.
 
    We are sending the measured data in decentralized clouds and from there by using the oraclizing technique, we collect the data from clouds, and we store them in Blockchain with the help of Oraclize smart contract. We can discuss deeply this with experiments. By changing the data storing method from centralized storages to decentralized storages like Blockchain, we can provide trust to the data and hence we can improve the prediction.
+
+
+***
 
 
 # 1: INTRODUCTION
@@ -59,7 +65,10 @@ Secure communication between IoT devices can be enhanced using Blockchain archit
 
 Decentralization of IoT devices is the familiar convention to make this happen. In our research, we found some robust methods to interconnect IoT devices with Blockchain. They are Oraclization of IoT data into a smart contract using Oraclize technique on Ethereum Blockchain. The other popular method is to store and retrieve the IoT data using decentralized data storages. This makes IoT devices to effectively store and share the data among them. The importance of Blockchain integrating with IoT can be discussed in three ways. They are building trust, reducing costs and accelerate transactions.
     
-    
+ 
+***
+
+   
 # 2: IDENTIFICATION OF THE PROBLEM
 
 ## 2.1: Brief Background of the problem:-
@@ -82,6 +91,9 @@ We have chosen a particular example of having trusted and reliable data. The exa
 ## 2.3: Problem statement:-
 
 By the changing of the world, it is needed to update with technology. It is needed to improve existing weather prediction techniques with the help of advanced technologies. To get more accuracy in weather prediction, there is a need to have trusted and reliable data and data is collected through a proper channel. Our problem is to prepare an automated channel to measure, collect and store the measurements of temperature, air pressure, humidity, precipitation, wind speed and location in Blockchain for the better prediction.
+
+
+***
 
 
 # 3: PRE-ANALYSIS, METHODS, AND TASKS USED TO SOLVE
@@ -181,6 +193,10 @@ In this way, we can take the data from the cloud to the smart contract of a Bloc
 
 The data which is taken into the smart contract is stored into the Blockchain permanently. No one can tamper this data. Hence, we built the automated non-human intervention process to prepare the trusted and reliable data which is used to predict the weather far better than now.
 
+
+***
+
+
 # 4: RESULT, INTERPRETATION OF RESULT AND FUTURE WORK
 
 ## 4.1: Result:-
@@ -195,6 +211,10 @@ The data will be further used to many of the applications such as information ga
 
 By the successful integration of things with Blockchain, we can even extend this to other real-life applications. One of the major applications is finding air quality index using IoT sensors and updating the measurements into the Blockchain with location and timestamp. We know the air quality index is used to find the pollutant levels in the surroundings. Hence, when government adopts this project and install these set up into various places of industries and factories, the government can monitor whether the factories and industries are releasing the pollution up to the extent kept by the government.
  
+
+***
+
+
 # REFERENCES
 
 	[1]	Satoshi Nakamoto, Bitcoin: A peer-to-peer electronic cash system, a white paper in 2008.
